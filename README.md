@@ -59,10 +59,6 @@ I'm a **Python developer** focused on building practical automation scripts and 
 
 ---
 
-### 📌 Featured Project
-
-- **[`python-media-automation`](https://github.com/iaadikumar/python-media-automation)** — A collection of Python automation exercises covering files, text, images, colors, audio, and speech with tests and practice workbooks.
-
 ---
 
 ### 📊 GitHub Stats
