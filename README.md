@@ -46,8 +46,9 @@ I build automation scripts and practical tools in Python, work across Linux and 
 
 ### 📊 GitHub Stats
 
-![Aadi's GitHub stats](https://github-readme-stats.vercel.app/api?username=iaadikumar&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iaadikumar&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=iaadikumar&theme=tokyonight&hide_border=true)
+![Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iaadikumar&theme=tokyonight)
+
 
 ---
 
