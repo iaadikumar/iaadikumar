@@ -1,12 +1,12 @@
 # Hi, I'm Aadi Kumar 👋
 
-**Python Developer • Cloud & DevOps Enthusiast • Automation & Infrastructure**
+**Python Developer • Learning & Exploring AI and DevOps**
 
-I build automation scripts in Python, work across Linux and Windows environments, manage databases, and explore cloud infrastructure and DevOps workflows on Microsoft Azure and AWS.
+I build automation scripts and practical tools in Python, work across Linux and Windows environments, and am actively diving deeper into **AI** and **DevOps** workflows—from cloud infrastructure on Microsoft Azure and AWS to CI/CD pipelines and databases.
 
 ---
 
-### 🔧 Core Tech Stack
+### 🔧 Tech Stack & Tools
 
 **Languages & Scripting**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -21,6 +21,11 @@ I build automation scripts in Python, work across Linux and Windows environments
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+**AI, Automation & Data**  
+![Automation](https://img.shields.io/badge/Automation_&_Scripting-4B8BBE?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Databases](https://img.shields.io/badge/Databases-336791?style=flat-square&logo=databricks&logoColor=white)
+
 **Operating Systems & Virtualization**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
@@ -28,17 +33,14 @@ I build automation scripts in Python, work across Linux and Windows environments
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
 
-**Databases**  
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Databases](https://img.shields.io/badge/Databases-336791?style=flat-square&logo=databricks&logoColor=white)
-
 ---
 
-### 🚀 What I Focus On
+### 🚀 Current Focus
 
-- **Automation & Scripting:** Writing Python, Bash, and PowerShell scripts to automate repetitive tasks, file workflows, and system utilities.
-- **Cloud & DevOps:** Building and testing deployments, containers, and CI/CD pipelines across Microsoft Azure and AWS.
-- **Databases:** Designing queries and integrating relational and cloud databases into Python-backed applications and scripts.
+- **Python & Automation:** Writing Python scripts to automate workflows, file handling, and day-to-day utilities.
+- **DevOps & Cloud:** Learning and experimenting with CI/CD pipelines, Docker, Kubernetes, and cloud infrastructure on Azure and AWS.
+- **AI & Practical Tools:** Exploring how to pair Python fundamentals with modern AI tools and workflows.
+- **Systems & Databases:** Managing Linux (Ubuntu Server) and Windows/Windows Server environments alongside SQL and cloud databases.
 
 ---
 
@@ -51,4 +53,4 @@ I build automation scripts in Python, work across Linux and Windows environments
 
 ### 🤝 Connect With Me
 
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/iaadikumar)
